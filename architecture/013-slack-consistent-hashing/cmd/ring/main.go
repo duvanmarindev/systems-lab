@@ -8,7 +8,7 @@ import (
 	"os"
 	"strings"
 
-	ring "github.com/DesiAPG/systems-lab/architecture/013-slack-consistent-hashing"
+	ring "github.com/duvanmarindev/systems-lab/architecture/013-slack-consistent-hashing"
 )
 
 func pct(n, total int) string {

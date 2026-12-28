@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	releasediff "github.com/DesiAPG/systems-lab/outages/L02-xz-2024"
+	releasediff "github.com/duvanmarindev/systems-lab/outages/L02-xz-2024"
 )
 
 func main() {

@@ -19,7 +19,7 @@ Fuentes oficiales:
 Compara **solo la versión**. No contiene ni prueba ningún exploit.
 
 ```bash
-go install github.com/DesiAPG/systems-lab/news/b03-gitlab-patch-check@latest
+go install github.com/duvanmarindev/systems-lab/news/b03-gitlab-patch-check@latest
 gitlab-patch-check --version 19.4.2-ee
 GITLAB_TOKEN=... gitlab-patch-check --url https://gitlab.tu-empresa.com   # lee /api/v4/version
 ```

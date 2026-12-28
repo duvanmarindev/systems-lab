@@ -26,7 +26,7 @@ Compara el tarball de una versión con su tag de git **antes de compilarlo** y m
 3. **Binarios opacos en los tests**: archivos binarios bajo `tests/` que ningún script del proyecto genera. En xz también estaban en git, así que se marcan aunque el tarball coincida.
 
 ```bash
-go run github.com/DesiAPG/systems-lab/outages/L02-xz-2024/cmd/release-diff@latest -demo
+go run github.com/duvanmarindev/systems-lab/outages/L02-xz-2024/cmd/release-diff@latest -demo
 # con un proyecto real:
 release-diff -tarball proyecto-1.2.tar.gz -tag v1.2 -repo ./proyecto
 ```

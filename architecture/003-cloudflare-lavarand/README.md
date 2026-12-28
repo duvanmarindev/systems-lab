@@ -19,7 +19,7 @@ Fuentes oficiales:
 
 ## La demo: `entropy-mix`
 ```bash
-go install github.com/DesiAPG/systems-lab/architecture/003-cloudflare-lavarand/cmd/entropy-mix@latest
+go install github.com/duvanmarindev/systems-lab/architecture/003-cloudflare-lavarand/cmd/entropy-mix@latest
 
 entropy-mix demo                 # mezcla 3 fuentes; el atacante conoce 2
 entropy-mix lint archivo.go ...  # math/rand usado para tokens o claves; sale con 1 si hay hallazgos

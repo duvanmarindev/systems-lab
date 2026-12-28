@@ -8,7 +8,7 @@ One Go module (1.24+), no external dependencies. The case notes and program outp
 
 | # | Case | What it shows | Code |
 | --- | --- | --- | --- |
-| 001 | GitLab, 2017 | The wrong database gets deleted | [`go-guard`](https://github.com/DesiAPG/go-guard) |
+| 001 | GitLab, 2017 | The wrong database gets deleted | [`go-guard`](https://github.com/duvanmarindev/go-guard) |
 | 002 | Cloudflare, 2019 | One regex takes down the network | [`regex-guard`](outages/002-cloudflare-2019-regex) |
 | 006 | Cloudflare, 2025 | A generated file doubles in size | [`config-gate`](outages/006-cloudflare-2025-feature-file) |
 | 007 | AWS S3, 2017 | A mistyped input removes too many servers | [`capacity-guard`](outages/007-aws-2017-s3) |
@@ -48,7 +48,7 @@ One Go module (1.24+), no external dependencies. The case notes and program outp
 ## Try it
 
 ```bash
-git clone https://github.com/DesiAPG/systems-lab && cd systems-lab
+git clone https://github.com/duvanmarindev/systems-lab && cd systems-lab
 go test ./...
 go run ./outages/002-cloudflare-2019-regex/cmd/regex-guard bench
 go run ./architecture/003-cloudflare-lavarand/cmd/entropy-mix demo

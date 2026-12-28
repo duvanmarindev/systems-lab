@@ -17,7 +17,7 @@ Fuente oficial: [New Tweets per second record, and how!](https://blog.x.com/engi
 
 ## La demo: `fanout`
 ```bash
-go run github.com/DesiAPG/systems-lab/performance/018-twitter-fanout/cmd/fanout@latest
+go run github.com/duvanmarindev/systems-lab/performance/018-twitter-fanout/cmd/fanout@latest
 ```
 
 Dos cosas del post, medidas:

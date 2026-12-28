@@ -14,7 +14,7 @@ import (
 	"math/bits"
 	"os"
 
-	entropymix "github.com/DesiAPG/systems-lab/architecture/003-cloudflare-lavarand"
+	entropymix "github.com/duvanmarindev/systems-lab/architecture/003-cloudflare-lavarand"
 )
 
 const info = "systems-lab/003 lavarand demo"

@@ -17,7 +17,7 @@ Fuente oficial: [Real-time Messaging](https://slack.engineering/real-time-messag
 
 ## La demo: `ring`
 ```bash
-go run github.com/DesiAPG/systems-lab/architecture/013-slack-consistent-hashing/cmd/ring@latest demo
+go run github.com/duvanmarindev/systems-lab/architecture/013-slack-consistent-hashing/cmd/ring@latest demo
 ring demo -canales 1000000 -servidores 20 -cae cs-7
 ```
 

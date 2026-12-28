@@ -39,7 +39,7 @@ Cuatro veces más texto (400 → 1 600 caracteres): el backtracking tarda unas *
 Un linter para tu CI que revisa tus regex antes de que lleguen a producción.
 
 ```bash
-go install github.com/DesiAPG/systems-lab/outages/002-cloudflare-2019-regex/cmd/regex-guard@latest
+go install github.com/duvanmarindev/systems-lab/outages/002-cloudflare-2019-regex/cmd/regex-guard@latest
 
 regex-guard lint reglas.txt              # un patrón por línea (# = comentario); sale con 1 si hay hallazgos
 regex-guard lint -e '.*(?:.*=.*)'
@@ -56,7 +56,7 @@ testdata/reglas.txt:8: ✖ cuantificador-anidado · cuantificador sin límite de
 
 En GitHub Actions:
 ```yaml
-- run: go install github.com/DesiAPG/systems-lab/outages/002-cloudflare-2019-regex/cmd/regex-guard@latest
+- run: go install github.com/duvanmarindev/systems-lab/outages/002-cloudflare-2019-regex/cmd/regex-guard@latest
 - run: regex-guard lint config/waf-rules.txt
 ```
 

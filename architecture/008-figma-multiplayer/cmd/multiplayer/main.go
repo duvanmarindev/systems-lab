@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	mp "github.com/DesiAPG/systems-lab/architecture/008-figma-multiplayer"
+	mp "github.com/duvanmarindev/systems-lab/architecture/008-figma-multiplayer"
 )
 
 func main() {

@@ -15,7 +15,7 @@ Fuente oficial: [Post-Incident Review on the Atlassian April 2022 outage](https:
 
 ## La demo: `softdel`
 ```bash
-go run github.com/DesiAPG/systems-lab/outages/012-atlassian-2022-soft-delete/cmd/softdel@latest demo
+go run github.com/duvanmarindev/systems-lab/outages/012-atlassian-2022-soft-delete/cmd/softdel@latest demo
 ```
 
 Cuatro defensas que le faltaron a esa API:

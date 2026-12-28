@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"os"
 
-	capacityguard "github.com/DesiAPG/systems-lab/outages/007-aws-2017-s3"
+	capacityguard "github.com/duvanmarindev/systems-lab/outages/007-aws-2017-s3"
 )
 
 //go:embed demo-pool.json

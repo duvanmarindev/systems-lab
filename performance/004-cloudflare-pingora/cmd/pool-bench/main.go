@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	poolbench "github.com/DesiAPG/systems-lab/performance/004-cloudflare-pingora"
+	poolbench "github.com/duvanmarindev/systems-lab/performance/004-cloudflare-pingora"
 )
 
 func main() {

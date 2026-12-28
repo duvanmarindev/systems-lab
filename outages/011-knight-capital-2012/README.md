@@ -17,7 +17,7 @@ Fuente oficial: [SEC, In the Matter of Knight Capital Americas LLC](https://www.
 
 ## La demo: `deploy-verify`
 ```bash
-go install github.com/DesiAPG/systems-lab/outages/011-knight-capital-2012/cmd/deploy-verify@latest
+go install github.com/duvanmarindev/systems-lab/outages/011-knight-capital-2012/cmd/deploy-verify@latest
 deploy-verify                 # 8 nodos, el 8 se quedó con el código viejo
 deploy-verify -viejo 0        # deploy completo: la flag se activa
 ```

@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	qslog "github.com/DesiAPG/systems-lab/architecture/005-cloudflare-quicksilver"
+	qslog "github.com/duvanmarindev/systems-lab/architecture/005-cloudflare-quicksilver"
 )
 
 func main() {

@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/DesiAPG/systems-lab/performance/018-twitter-fanout"
+	"github.com/duvanmarindev/systems-lab/performance/018-twitter-fanout"
 )
 
 func main() {

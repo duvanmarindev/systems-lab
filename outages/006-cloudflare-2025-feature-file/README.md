@@ -19,7 +19,7 @@ Fuentes oficiales:
 
 ## La demo: `config-gate`
 ```bash
-go install github.com/DesiAPG/systems-lab/outages/006-cloudflare-2025-feature-file/cmd/config-gate@latest
+go install github.com/duvanmarindev/systems-lab/outages/006-cloudflare-2025-feature-file/cmd/config-gate@latest
 config-gate check NUEVO.json -prev ULTIMO_BUENO.json [-max 200] [-growth 1.5]
 ```
 

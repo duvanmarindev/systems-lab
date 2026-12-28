@@ -16,7 +16,7 @@ Fuente oficial: [Anthropic, PBC · Form S-1 (SEC EDGAR)](https://www.sec.gov/Arc
 Un planificador mínimo que reparte trabajos entre **flotas de aceleradores distintas** (cada una con su precio, velocidad y número de slots) y lo compara con mandar todo a **una sola flota**. Para cada trabajo elige la flota que minimiza costo + espera ponderada.
 
 ```bash
-go install github.com/DesiAPG/systems-lab/news/b04-chip-router@latest
+go install github.com/duvanmarindev/systems-lab/news/b04-chip-router@latest
 chip-router                  # 20.000 trabajos, 9 por tick
 chip-router -ritmo 6         # con menos carga, una sola flota alcanza
 ```

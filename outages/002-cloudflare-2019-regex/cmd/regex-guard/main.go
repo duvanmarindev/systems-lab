@@ -16,7 +16,7 @@ import (
 	"strings"
 	"time"
 
-	regexguard "github.com/DesiAPG/systems-lab/outages/002-cloudflare-2019-regex"
+	regexguard "github.com/duvanmarindev/systems-lab/outages/002-cloudflare-2019-regex"
 )
 
 func main() {

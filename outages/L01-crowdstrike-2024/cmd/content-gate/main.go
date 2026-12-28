@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"os"
 
-	cg "github.com/DesiAPG/systems-lab/outages/L01-crowdstrike-2024"
+	cg "github.com/duvanmarindev/systems-lab/outages/L01-crowdstrike-2024"
 )
 
 func main() {

@@ -17,7 +17,7 @@ Fuente oficial: [Summary of the Amazon S3 Service Disruption in the Northern Vir
 
 ## La demo: `capacity-guard`
 ```bash
-go install github.com/DesiAPG/systems-lab/outages/007-aws-2017-s3/cmd/capacity-guard@latest
+go install github.com/duvanmarindev/systems-lab/outages/007-aws-2017-s3/cmd/capacity-guard@latest
 capacity-guard --match PATRÓN [--pool pool.json] [--dry-run]
 ```
 

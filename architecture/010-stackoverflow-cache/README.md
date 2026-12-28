@@ -15,7 +15,7 @@ Fuente oficial: [Stack Overflow: The Architecture – 2016 Edition](https://nick
 
 ## La demo: `cache-bench`
 ```bash
-go install github.com/DesiAPG/systems-lab/architecture/010-stackoverflow-cache/cmd/cache-bench@latest
+go install github.com/duvanmarindev/systems-lab/architecture/010-stackoverflow-cache/cmd/cache-bench@latest
 cache-bench                       # 20.000 peticiones, 64 en paralelo
 cache-bench -sql 10ms -par 128
 ```

@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	configgate "github.com/DesiAPG/systems-lab/outages/006-cloudflare-2025-feature-file"
+	configgate "github.com/duvanmarindev/systems-lab/outages/006-cloudflare-2025-feature-file"
 )
 
 func main() {

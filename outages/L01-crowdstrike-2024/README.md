@@ -21,7 +21,7 @@ Fuentes oficiales:
 
 ## La demo: `content-gate`
 ```bash
-go run github.com/DesiAPG/systems-lab/outages/L01-crowdstrike-2024/cmd/content-gate@latest demo
+go run github.com/duvanmarindev/systems-lab/outages/L01-crowdstrike-2024/cmd/content-gate@latest demo
 ```
 
 Un mini intérprete de reglas que reproduce el caso: plantilla de 21 campos, sensor que entrega 20, la regla de marzo (comodín en el 21) y la del 19 de julio (criterio real en el 21). Muestra las cuatro capas:

@@ -19,7 +19,7 @@ Fuentes oficiales:
 
 ## La demo: `qs-mini`
 ```bash
-go install github.com/DesiAPG/systems-lab/architecture/005-cloudflare-quicksilver/cmd/qs-mini@latest
+go install github.com/duvanmarindev/systems-lab/architecture/005-cloudflare-quicksilver/cmd/qs-mini@latest
 qs-mini demo                       # 10 000 cambios, 3 réplicas, 5 % de mensajes perdidos
 qs-mini demo -loss 0.2 -skew 30    # más caos: más pérdida y relojes más desfasados
 ```

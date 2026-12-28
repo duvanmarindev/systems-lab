@@ -15,7 +15,7 @@ Fuente oficial: [How Discord Stores Trillions of Messages](https://discord.com/b
 
 ## La demo: `coalesce-bench`
 ```bash
-go install github.com/DesiAPG/systems-lab/performance/009-discord-coalescing/cmd/coalesce-bench@latest
+go install github.com/duvanmarindev/systems-lab/performance/009-discord-coalescing/cmd/coalesce-bench@latest
 coalesce-bench                 # 1000 peticiones iguales a la vez
 coalesce-bench -n 5000 -costo 10ms
 ```

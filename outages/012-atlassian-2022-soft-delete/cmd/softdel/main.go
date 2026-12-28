@@ -6,7 +6,7 @@ import (
 	"os"
 	"time"
 
-	softdel "github.com/DesiAPG/systems-lab/outages/012-atlassian-2022-soft-delete"
+	softdel "github.com/duvanmarindev/systems-lab/outages/012-atlassian-2022-soft-delete"
 )
 
 func check(ok bool) string {

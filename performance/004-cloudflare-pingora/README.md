@@ -20,7 +20,7 @@ Fuentes oficiales:
 
 ## La demo: `pool-bench`
 ```bash
-go install github.com/DesiAPG/systems-lab/performance/004-cloudflare-pingora/cmd/pool-bench@latest
+go install github.com/duvanmarindev/systems-lab/performance/004-cloudflare-pingora/cmd/pool-bench@latest
 pool-bench                  # 4000 peticiones, 16 en vuelo, 16 workers
 pool-bench -n 20000 -c 32   # más carga
 ```

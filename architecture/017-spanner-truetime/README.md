@@ -17,7 +17,7 @@ Fuentes oficiales: [Spanner: Google's Globally-Distributed Database](https://res
 
 ## La demo: `truetime`
 ```bash
-go run github.com/DesiAPG/systems-lab/architecture/017-spanner-truetime/cmd/truetime@latest demo
+go run github.com/duvanmarindev/systems-lab/architecture/017-spanner-truetime/cmd/truetime@latest demo
 truetime demo -atraso 3ms -eps 4ms
 ```
 

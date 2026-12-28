@@ -9,7 +9,7 @@ import (
 	"os"
 	"time"
 
-	tt "github.com/DesiAPG/systems-lab/architecture/017-spanner-truetime"
+	tt "github.com/duvanmarindev/systems-lab/architecture/017-spanner-truetime"
 )
 
 func main() {
